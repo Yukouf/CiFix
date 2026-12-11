@@ -1,4 +1,4 @@
-# cifix
+# CiFix
 
 Quand un développeur envoie du code, des tests automatiques se lancent. S'ils échouent, la livraison est bloquée.
 cifix cherche la cause, propose une correction et vérifie qu'elle marche. **Rien n'est envoyé sans ton accord.**
