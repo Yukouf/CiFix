@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1125" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f5a03a"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d07f"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#aab4c3"/></marker>
+  </defs>
+  <rect width="2000" height="1125" fill="#0d1726"/>
+
+  <text x="1000" y="95" text-anchor="middle" fill="#ffffff" font-size="56" font-weight="800" letter-spacing="2">OÙ SE TROUVE QUOI ?</text>
+  <text x="1000" y="145" text-anchor="middle" fill="#aab4c3" font-size="26">Ton PC d’un côté, GitHub de l’autre. Les numéros donnent l’ordre.</text>
+
+  <!-- Zones -->
+  <rect x="48" y="197" width="787" height="857" rx="22" fill="#10203a" stroke="#3aa0f0" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="140" y="268" fill="#5cb8ff" font-size="32" font-weight="800">TON PC</text>
+  <rect x="1165" y="197" width="787" height="857" rx="22" fill="#151d2b" stroke="#8a94a6" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="1258" y="268" fill="#c8d0dc" font-size="32" font-weight="800">GITHUB (sur internet)</text>
+
+  <!-- PC : copie cassée -->
+  <rect x="102" y="328" width="678" height="140" rx="16" fill="#1f2a3a" stroke="#8a94a6" stroke-width="3"/>
+  <text x="210" y="388" fill="#ffffff" font-size="28" font-weight="800">Copie du projet cassé</text>
+  <text x="210" y="422" fill="#c8d0dc" font-size="21">Dossier ~\cifix-demo</text>
+
+  <line x1="441" y1="470" x2="441" y2="548" stroke="#aab4c3" stroke-width="3" marker-end="url(#aw)"/>
+
+  <!-- PC : cifix + IA -->
+  <rect x="102" y="563" width="328" height="155" rx="16" fill="#143150" stroke="#3aa0f0" stroke-width="3"/>
+  <text x="210" y="630" fill="#ffffff" font-size="28" font-weight="800">cifix</text>
+  <text x="210" y="663" fill="#c8d0dc" font-size="21">Ton outil.</text>
+  <text x="210" y="690" fill="#c8d0dc" font-size="21">Il dirige tout.</text>
+  <rect x="453" y="563" width="328" height="155" rx="16" fill="#28244a" stroke="#a678f0" stroke-width="3"/>
+  <text x="562" y="630" fill="#ffffff" font-size="28" font-weight="800">L’IA (Qwen)</text>
+  <text x="562" y="663" fill="#c8d0dc" font-size="21">Trouve et écrit</text>
+  <text x="562" y="690" fill="#c8d0dc" font-size="21">la correction.</text>
+
+  <line x1="441" y1="720" x2="441" y2="798" stroke="#aab4c3" stroke-width="3" marker-end="url(#aw)"/>
+
+  <!-- PC : copie réparée -->
+  <rect x="102" y="813" width="678" height="140" rx="16" fill="#163a35" stroke="#34d07f" stroke-width="3"/>
+  <text x="210" y="873" fill="#ffffff" font-size="28" font-weight="800">Copie réparée</text>
+  <text x="210" y="907" fill="#c8d0dc" font-size="21">Les tests passent sur ton PC.</text>
+  <text x="441" y="1008" text-anchor="middle" fill="#5cb8ff" font-size="25" font-weight="700">② cifix et l’IA réparent la copie</text>
+
+  <!-- GitHub : version officielle -->
+  <rect x="1219" y="328" width="678" height="140" rx="16" fill="#3a1f2a" stroke="#f0505a" stroke-width="3"/>
+  <text x="1328" y="388" fill="#ffffff" font-size="28" font-weight="800">cifix-demo (version officielle)</text>
+  <text x="1328" y="422" fill="#c8d0dc" font-size="21">Ses tests échouent : il y a une erreur.</text>
+
+  <!-- GitHub : correction proposée -->
+  <rect x="1219" y="813" width="678" height="140" rx="16" fill="#163a35" stroke="#34d07f" stroke-width="3"/>
+  <text x="1328" y="873" fill="#ffffff" font-size="28" font-weight="800">Correction proposée</text>
+  <text x="1328" y="907" fill="#c8d0dc" font-size="21">GitHub relance les tests : ils passent.</text>
+
+  <line x1="1558" y1="806" x2="1558" y2="700" stroke="#34d07f" stroke-width="4" marker-end="url(#ag)"/>
+  <text x="1558" y="610" text-anchor="middle" fill="#34d07f" font-size="24" font-weight="700">④ Quelqu’un clique sur « Merge »</text>
+  <text x="1558" y="640" text-anchor="middle" fill="#c8d0dc" font-size="21">et la correction remplace</text>
+  <text x="1558" y="666" text-anchor="middle" fill="#c8d0dc" font-size="21">la version cassée.</text>
+
+  <!-- Flèches entre les zones -->
+  <line x1="1212" y1="398" x2="792" y2="398" stroke="#f5a03a" stroke-width="4" marker-end="url(#ao)"/>
+  <text x="1000" y="345" text-anchor="middle" fill="#f5a03a" font-size="24" font-weight="700">① cifix récupère</text>
+  <text x="1000" y="373" text-anchor="middle" fill="#f5a03a" font-size="24" font-weight="700">le projet cassé</text>
+
+  <line x1="790" y1="883" x2="1210" y2="883" stroke="#34d07f" stroke-width="4" marker-end="url(#ag)"/>
+  <text x="1000" y="828" text-anchor="middle" fill="#34d07f" font-size="24" font-weight="700">③ Tu dis « oui » :</text>
+  <text x="1000" y="857" text-anchor="middle" fill="#34d07f" font-size="24" font-weight="700">cifix envoie la correction</text>
+
+  <text x="1000" y="1098" text-anchor="middle" fill="#aab4c3" font-size="22">Pendant la réparation, le vrai projet sur GitHub n’est pas touché.</text>
+</svg>
